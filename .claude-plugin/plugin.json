@@ -1,0 +1,8 @@
+{
+  "name": "jetson-f2fs",
+  "description": "Build and install F2FS kernel module on NVIDIA Jetson AGX Orin. Automates building f2fs.ko and crc32_generic.ko out-of-tree, with optional NVMe formatting and mounting.",
+  "version": "1.0.0",
+  "author": {
+    "name": "long-pham"
+  }
+}
